@@ -125,9 +125,10 @@ flutter run
 
  👥 Team Members
 
+- Noor Fatima
 - Zulekha Amjad
 - Murva Ameen
-- Noor Fatima
+
 
 ---
 
