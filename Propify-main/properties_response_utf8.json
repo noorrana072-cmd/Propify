@@ -1,0 +1,366 @@
+﻿{
+    "status":  true,
+    "message":  "Properties fetched successfully",
+    "data":  [
+                 {
+                     "id":  "73",
+                     "title":  "oldage",
+                     "rent_amount":  "25000.00",
+                     "rooms":  "12",
+                     "bathrooms":  "13",
+                     "city":  "Lahore",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1784111033_0_1000189173.jpg"
+                 },
+                 {
+                     "id":  "72",
+                     "title":  "my house",
+                     "rent_amount":  "100000.00",
+                     "rooms":  "3",
+                     "bathrooms":  "2",
+                     "city":  "Shahkot",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1784050316_0_1000179969.jpg"
+                 },
+                 {
+                     "id":  "71",
+                     "title":  "bgnu nns",
+                     "rent_amount":  "5000.00",
+                     "rooms":  "8",
+                     "bathrooms":  "8",
+                     "city":  "Nankana Sahib",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782457365_0_1000203914.jpg"
+                 },
+                 {
+                     "id":  "70",
+                     "title":  "gulberg",
+                     "rent_amount":  "5000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "0",
+                     "city":  "Lahore Cant",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782456537_0_1000203914.jpg"
+                 },
+                 {
+                     "id":  "69",
+                     "title":  "banigala",
+                     "rent_amount":  "258900.00",
+                     "rooms":  "6",
+                     "bathrooms":  "8",
+                     "city":  "Islamabad",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782455897_0_1000203915.jpg"
+                 },
+                 {
+                     "id":  "68",
+                     "title":  "zule shah home",
+                     "rent_amount":  "2500.00",
+                     "rooms":  "8",
+                     "bathrooms":  "8",
+                     "city":  "Defense",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782454226_0_1000203914.jpg"
+                 },
+                 {
+                     "id":  "67",
+                     "title":  "house",
+                     "rent_amount":  "6000.00",
+                     "rooms":  "9",
+                     "bathrooms":  "2",
+                     "city":  "More Khunda",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782285633_0_100588.jpg"
+                 },
+                 {
+                     "id":  "66",
+                     "title":  "colony",
+                     "rent_amount":  "8000.00",
+                     "rooms":  "4",
+                     "bathrooms":  "2",
+                     "city":  "nankana sahib",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782285319_0_100588.jpg"
+                 },
+                 {
+                     "id":  "65",
+                     "title":  "alishba home",
+                     "rent_amount":  "35000.00",
+                     "rooms":  "8",
+                     "bathrooms":  "8",
+                     "city":  "Karachi Division",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1782185852_0_1000203915.jpg"
+                 },
+                 {
+                     "id":  "64",
+                     "title":  "Rana",
+                     "rent_amount":  "50000.00",
+                     "rooms":  "8",
+                     "bathrooms":  "5",
+                     "city":  "Lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1782139245_0_79865.jpg"
+                 },
+                 {
+                     "id":  "63",
+                     "title":  "murva home",
+                     "rent_amount":  "58000.00",
+                     "rooms":  "8",
+                     "bathrooms":  "5",
+                     "city":  "Lahore Cant",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1782100905_0_1000203915.jpg"
+                 },
+                 {
+                     "id":  "62",
+                     "title":  "Noor home",
+                     "rent_amount":  "25800.00",
+                     "rooms":  "8",
+                     "bathrooms":  "8",
+                     "city":  "Lahore Cant",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1782043111_0_1000203914.jpg"
+                 },
+                 {
+                     "id":  "60",
+                     "title":  "pm house",
+                     "rent_amount":  "658008.00",
+                     "rooms":  "5",
+                     "bathrooms":  "8",
+                     "city":  "Lahore Cant",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1780642374_0_1000184499.jpg"
+                 },
+                 {
+                     "id":  "59",
+                     "title":  "house",
+                     "rent_amount":  "50000.00",
+                     "rooms":  "3",
+                     "bathrooms":  "3",
+                     "city":  "Lahore Cant",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1780076913_0_1000164153.jpg"
+                 },
+                 {
+                     "id":  "58",
+                     "title":  "ary laguna",
+                     "rent_amount":  "258000.00",
+                     "rooms":  "12",
+                     "bathrooms":  "12",
+                     "city":  "Islamabad Capital Territory",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1780070928_0_1000189171.jpg"
+                 },
+                 {
+                     "id":  "57",
+                     "title":  "home",
+                     "rent_amount":  "58000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "8",
+                     "city":  "Lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1779076268_0_1000189174.jpg"
+                 },
+                 {
+                     "id":  "56",
+                     "title":  "gulberg resudencia",
+                     "rent_amount":  "85000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "9",
+                     "city":  "Model Town",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1778908847_0_1000189175.jpg"
+                 },
+                 {
+                     "id":  "38",
+                     "title":  "BGNU",
+                     "rent_amount":  "580000.00",
+                     "rooms":  "15",
+                     "bathrooms":  "15",
+                     "city":  "lahore",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1775015995_0_1000175868.jpg"
+                 },
+                 {
+                     "id":  "36",
+                     "title":  "luxury house",
+                     "rent_amount":  "58000.00",
+                     "rooms":  "15",
+                     "bathrooms":  "12",
+                     "city":  "lahore",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1774586049_0_1000174232.jpg"
+                 },
+                 {
+                     "id":  "35",
+                     "title":  "GBNU",
+                     "rent_amount":  "258000.00",
+                     "rooms":  "15",
+                     "bathrooms":  "18",
+                     "city":  "lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1774529038_0_1000170676.jpg"
+                 },
+                 {
+                     "id":  "34",
+                     "title":  "haweli",
+                     "rent_amount":  "90000.00",
+                     "rooms":  "3",
+                     "bathrooms":  "5",
+                     "city":  "lahore",
+                     "status":  "occupied",
+                     "image_url":  "uploads/properties/1773733814_0_1000170677.jpg"
+                 },
+                 {
+                     "id":  "33",
+                     "title":  "plaza",
+                     "rent_amount":  "5643000.00",
+                     "rooms":  "16",
+                     "bathrooms":  "18",
+                     "city":  "Islamabad",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773732765_0_1000170680.jpg"
+                 },
+                 {
+                     "id":  "32",
+                     "title":  "empire",
+                     "rent_amount":  "67009.00",
+                     "rooms":  "6",
+                     "bathrooms":  "8",
+                     "city":  "lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773731456_0_1000170676.jpg"
+                 },
+                 {
+                     "id":  "31",
+                     "title":  "hmara Ghar",
+                     "rent_amount":  "60000.00",
+                     "rooms":  "4",
+                     "bathrooms":  "2",
+                     "city":  "Lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773729374_0_pexels-austin-51740-187815.jpg"
+                 },
+                 {
+                     "id":  "30",
+                     "title":  "grey house",
+                     "rent_amount":  "10000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "3",
+                     "city":  "Lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773677152_house2.jpg"
+                 },
+                 {
+                     "id":  "28",
+                     "title":  "black house",
+                     "rent_amount":  "70000.00",
+                     "rooms":  "6",
+                     "bathrooms":  "4",
+                     "city":  "lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773677078_bed.jpg"
+                 },
+                 {
+                     "id":  "27",
+                     "title":  "white house",
+                     "rent_amount":  "10000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "3",
+                     "city":  "Lahore",
+                     "status":  "unlisted",
+                     "image_url":  "uploads/properties/1773676969_bed.jpg"
+                 },
+                 {
+                     "id":  "23",
+                     "title":  "lahore vilah",
+                     "rent_amount":  "12000.00",
+                     "rooms":  "6",
+                     "bathrooms":  "7",
+                     "city":  "lahore",
+                     "status":  "unlisted",
+                     "image_url":  "uploads/properties/1773598012_property.jpg"
+                 },
+                 {
+                     "id":  "21",
+                     "title":  "zule home",
+                     "rent_amount":  "45000.00",
+                     "rooms":  "22",
+                     "bathrooms":  "22",
+                     "city":  "lhr",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773596008_property.jpg"
+                 },
+                 {
+                     "id":  "20",
+                     "title":  "luxary home",
+                     "rent_amount":  "789000.00",
+                     "rooms":  "13",
+                     "bathrooms":  "11",
+                     "city":  "lhr",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773375772_property.jpg"
+                 },
+                 {
+                     "id":  "19",
+                     "title":  "white house",
+                     "rent_amount":  "67899.00",
+                     "rooms":  "9",
+                     "bathrooms":  "9",
+                     "city":  "lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773375169_property.jpg"
+                 },
+                 {
+                     "id":  "18",
+                     "title":  "vittage",
+                     "rent_amount":  "450000.00",
+                     "rooms":  "9",
+                     "bathrooms":  "7",
+                     "city":  "islamabad",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773374280_property.jpg"
+                 },
+                 {
+                     "id":  "16",
+                     "title":  "villah",
+                     "rent_amount":  "56000.00",
+                     "rooms":  "6",
+                     "bathrooms":  "5",
+                     "city":  "lahore",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773300418_1000168816.jpg"
+                 },
+                 {
+                     "id":  "14",
+                     "title":  "home",
+                     "rent_amount":  "4500.00",
+                     "rooms":  "4",
+                     "bathrooms":  "5",
+                     "city":  "567",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773293894_property.jpg"
+                 },
+                 {
+                     "id":  "8",
+                     "title":  "DHA Apartment",
+                     "rent_amount":  "90000.00",
+                     "rooms":  "5",
+                     "bathrooms":  "2",
+                     "city":  "Karachi",
+                     "status":  "available",
+                     "image_url":  "uploads/properties/1773217731_house2.jpg"
+                 },
+                 {
+                     "id":  "6",
+                     "title":  "home village",
+                     "rent_amount":  "35800.00",
+                     "rooms":  "6",
+                     "bathrooms":  "6",
+                     "city":  "lahore",
+                     "status":  "unlisted",
+                     "image_url":  "uploads/properties/1773214425_1000168820.jpg"
+                 }
+             ]
+}

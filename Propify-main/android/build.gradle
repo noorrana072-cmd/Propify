@@ -1,0 +1,35 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+
+ext {
+    compileSdkVersion = 35
+    minSdkVersion = 23
+    targetSdkVersion = 35
+}
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    
+    // Inject properties to satisfy flutter.groovy in plugins like geolocator_android
+    if (project.name == 'geolocator_android') {
+        project.ext.flutter = [
+            compileSdkVersion: 35,
+            minSdkVersion: 23,
+            targetSdkVersion: 35
+        ]
+    }
+}
+
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
